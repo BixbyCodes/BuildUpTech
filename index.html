@@ -17,11 +17,19 @@
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
+    <!-- Slick Carousel CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
     <!-- Main CSS -->
     <link rel="stylesheet" href="css/style.css">
     
     <!-- Preload critical resources -->
     <link rel="preload" href="css/style.css" as="style">
+    <link rel="preload" href="images/favicon.png" as="image">
 </head>
 <body>
     <!-- Navigation -->
@@ -37,9 +45,10 @@
                     <a href="#home" class="nav-link active">Home</a>
                     <a href="#about" class="nav-link">About</a>
                     <a href="#services" class="nav-link">Services</a>
+                    <a href="#pricing" class="nav-link">Pricing</a>
                     <a href="#projects" class="nav-link">Our Work</a>
                     <a href="#team" class="nav-link">Team</a>
-                    <a href="#contact" class="nav-link btn btn-outline">Get in Touch</a>
+                    <a href="#contact" class="nav-link btn ">Get in Touch</a>
                 </div>
                 
                 <button class="hamburger" id="hamburger" aria-label="Menu">
@@ -59,6 +68,37 @@
                     <h1>Enterprise-Grade Web Solutions for Scaling Businesses</h1>
                     <p class="hero-subtitle">We design, build, and maintain high-performance websites and web applications that drive growth and deliver measurable results for modern businesses.</p>
                 </div>
+                
+                <!-- Hero Carousel -->
+                <div class="hero-carousel-container">
+                    <div class="hero-carousel">
+                        <div class="carousel-slide">
+                            <img src="./images/Airbnb.png" alt="Web Development">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="./images/Build Up.png" alt="Mobile Development">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="./images/Amazon.png" alt="UI/UX Design">
+                        </div>
+                         <div class="carousel-slide">
+                            <img src="./images/Hirenext.png" alt="UI/UX Design">
+                        </div>
+                         <div class="carousel-slide">
+                            <img src="./images/Hotel.jpg" alt="UI/UX Design">
+                        </div>
+                         <div class="carousel-slide">
+                            <img src="./images/Opulent.png" alt="UI/UX Design">
+                        </div>
+                       <div class="carousel-slide">
+                            <img src="./images/Zencash.png" alt="UI/UX Design">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="./images/Wonderlost.png" alt="Cloud Solutions">
+                        </div>
+                    </div>
+                </div>
+            
             </div>
         </div>
         <div class="hero-bg-pattern"></div>
@@ -132,7 +172,7 @@
                     <div class="service-icon">
                         <i class="fas fa-edit"></i>
                     </div>
-                    <h3>Content Writing & Copy</h3>
+                    <h3>Content Writing </h3>
                     <p>Professional, SEO-friendly content writing tailored for business and technical audiences.</p>
                 </div>
                 
@@ -144,7 +184,15 @@
                     <h3>Database Design & Management</h3>
                     <p>Designing, managing, and optimizing databases for reliability and performance.</p>
                 </div>
-                
+                <!-- Service 6 -->
+                 <div class="service-card">
+                     <div class="service-icon">
+                         <i class="fas fa-rocket"></i>
+                     </div>
+                     <h3>Deployment, Hosting & Optimization</h3>
+                     <p>Secure deployment, cloud hosting setup, performance optimization, and smooth go-live support.</p>
+                 </div>
+
                 <!-- Service 5 -->
                 <div class="service-card">
                     <div class="service-icon">
@@ -157,69 +205,244 @@
         </div>
     </section>
 
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Simple, Transparent Pricing</h2>
+                <p class="section-subtitle">Choose the right plan for your business needs</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Pricing Card 1 -->
+                <div class="pricing-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-badge">Starter</div>
+                    <div class="card-header">
+                        <h3>Starter Website</h3>
+                        <div class="price">₹30,000<small>+</small></div>
+                        <p class="price-note">One-time development fee</p>
+                        <div class="card-tags">
+                            <span class="tag"><i class="fas fa-rocket"></i> Fast Hosting</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h4>Perfect for small businesses</h4>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check-circle"></i> Custom UI/UX design</li>
+                            <li><i class="fas fa-check-circle"></i> Responsive development</li>
+                            <li><i class="fas fa-check-circle"></i> Basic SEO setup</li>
+                            <li><i class="fas fa-check-circle"></i> 1-month support</li>
+                        </ul>
+                        <div class="card-footer">
+                            <a href="#contact" class="btn btn-primary">Get Started</a>
+                            <p class="guarantee"><i class="fas fa-check-circle"></i> 14-day satisfaction guarantee</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pricing Card 2 (Featured) -->
+                <div class="pricing-card featured" data-aos="fade-up" data-aos-delay="150">
+                    <div class="card-badge primary">Best Value</div>
+                    <div class="card-header">
+                        <h3>Business Solution</h3>
+                        <div class="price">₹75,000<small>+</small></div>
+                        <p class="price-note">Comprehensive package</p>
+                        <div class="card-tags">
+                            <span class="tag"><i class="fas fa-tools"></i> Full Support</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h4>Everything in Starter, plus:</h4>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check-circle"></i> Custom features & functionality</li>
+                            <li><i class="fas fa-check-circle"></i> E-commerce integration</li>
+                            <li><i class="fas fa-check-circle"></i> Advanced SEO</li>
+                            <li><i class="fas fa-check-circle"></i> 6-month support</li>
+                        </ul>
+                        <div class="card-footer">
+                            <a href="#contact" class="btn btn-white">Get Business Plan</a>
+                            <p class="guarantee"><i class="fas fa-check-circle"></i> 30-day money-back guarantee</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pricing Card 3 -->
+                <div class="pricing-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-badge">Enterprise</div>
+                    <div class="card-header">
+                        <h3>Enterprise Solution</h3>
+                        <div class="price">Custom Quote</div>
+                        <p class="price-note">Tailored to your needs</p>
+                        <div class="card-tags">
+                            <span class="tag"><i class="fas fa-headset"></i> 24/7 Support</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h4>For growing businesses</h4>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check-circle"></i> Custom web application</li>
+                            <li><i class="fas fa-check-circle"></i> API development</li>
+                            <li><i class="fas fa-check-circle"></i> Priority support</li>
+                            <li><i class="fas fa-check-circle"></i> Dedicated account manager</li>
+                        </ul>
+                        <div class="card-footer">
+                            <a href="#contact" class="btn btn-primary">Contact Sales</a>
+                            <p class="guarantee"><i class="fas fa-check-circle"></i> Custom SLA available</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pricing Card 4 -->
+                <div class="pricing-card" data-aos="fade-up" data-aos-delay="250">
+                    <div class="card-badge">Support</div>
+                    <div class="card-header">
+                        <h3>Maintenance & Support</h3>
+                        <div class="price">₹2,000<small>/month</small></div>
+                        <p class="price-note">Optional subscription</p>
+                        <div class="card-tags">
+                            <span class="tag"><i class="fas fa-lock"></i> Security</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h4>Peace of mind</h4>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check-circle"></i> Regular security updates</li>
+                            <li><i class="fas fa-check-circle"></i> Performance optimization</li>
+                            <li><i class="fas fa-check-circle"></i> Priority support</li>
+                            <li><i class="fas fa-check-circle"></i> Monthly reports</li>
+                        </ul>
+                        <div class="card-footer">
+                            <a href="#contact" class="btn btn-primary">Get Support</a>
+                            <p class="guarantee"><i class="fas fa-check-circle"></i> Cancel anytime</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Info and Disclaimer Grid -->
+            <div class="pricing-info-grid">
+                <!-- Additional Information Card -->
+                <div class="info-card" data-aos="fade-up">
+                    <div class="info-icon">
+                        <i class="fas fa-info-circle"></i>
+                    </div>
+                    <div class="info-content">
+                        <h4>Additional Information</h4>
+                        <ul class="info-list">
+                            <li>Domain registration: ₹5,000 (if required)</li>
+                            <li>Hosting: Starting at ₹2,000/month</li>
+                            <li>SSL Certificate: Included with hosting</li>
+                            <li>Content updates: Available as add-on service</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Disclaimer Card -->
+                <div class="disclaimer-card" data-aos="fade-up" data-aos-delay="50">
+                    <div class="disclaimer-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <div class="disclaimer-content">
+                        <h4>Important Disclaimers</h4>
+                        <ul class="disclaimer-list">
+                            <li>Final pricing may vary based on project scope and requirements</li>
+                            <li>No new feature or change will be implemented without mutual agreement</li>
+                            <li>Requests after approval are treated as new requirements</li>
+                            <li>Delivery timelines depend on feedback and scope changes</li>
+                            <li>Source code and assets are delivered only after full payment</li>
+                            <li>We are not responsible for third-party service downtime or policy changes</li>
+                            <li>Client is responsible for providing content unless agreed otherwise</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Team Section -->
     <section id="team" class="team">
         <div class="container">
-            <h2 class="section-title">Our Team</h2>
+            <div class="section-header">
+                <h2 class="section-title">Meet Our Expert Team</h2>
+                <p class="section-subtitle">Passionate professionals dedicated to delivering exceptional results</p>
+            </div>
+            
             <div class="team-grid">
                 <!-- Team Member 1 -->
-                <div class="team-member">
-                    <div class="member-image">
-                        <img src="images/Bipul.jpg" alt="Bipul Chamoli">
-                    </div>
-                    <h3>Bipul Chamoli</h3>
-                    <p class="role">Full- Stack Developer & Deployment Engineer</p>
-                    <div class="skills">
-                        <span>Backend Development</span>
-                        <span>Database Design & APIs</span>
-                        <span>Cloud Deployment</span>
-                        <span>Server Optimization</span>
-                    </div>
-                    <p class="experience">2+ years experience</p>
-                    <div class="social-links">
-                        <a href="https://x.com/NullPointerzx" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+                <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-card-inner">
+                        <div class="team-img">
+                            <img src="images/Bipul.jpg" alt="Bipul Chamoli">
+                            <div class="team-social">
+                                <a href="https://x.com/NullPointerzx" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="https://www.linkedin.com/in/bipul-chamoli-bb4175296/" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-info">
+                            <h3>Bipul Chamoli</h3>
+                            <p class="position">Full- Stack Developer & Deployment Engineer</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">Backend Development</span>
+                                <span class="skill-tag">Database Design & APIs</span>
+                                <span class="skill-tag">Cloud Deployment</span>
+                                <span class="skill-tag">Server Optimization</span>
+                            </div>
+                            <p class="team-quote">“I believe a website should not just work — it should scale, stay secure, and perform reliably in real-world conditions.”</p>
+                            <a href="#contact" class="btn-team">Contact Me</a>
+                        </div>
                     </div>
                 </div>
 
                 <!-- Team Member 2 -->
-                <div class="team-member">
-                    <div class="member-image">
-                        <img src="images/utsav.jpeg" alt="Utsav Tripathi">
-                    </div>
-                    <h3>Utsav Tripathi</h3>
-                    <p class="role">Full-Stack Developer & UI/UX Designer</p>
-                    <div class="skills">
-                        <span>Frontend Development</span>
-                        <span>UI/UX Design</span>
-                        <span>Responsive Design</span>
-                        <span>Content Strategy</span>
-                    </div>
-                    <p class="experience">2+ years experience</p>
-                    <div class="social-links">
-                        <a href="https://x.com/bixbycodes" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+                <div class="team-card featured" data-aos="fade-up" data-aos-delay="200">
+                    
+                    <div class="team-card-inner">
+                        <div class="team-img">
+                            <img src="images/utsav.jpeg" alt="Utsav Tripathi">
+                            <div class="team-social">
+                                <a href="https://x.com/bixbycodes" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                   <a href="https://www.linkedin.com/in/fullstackdevlopment?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-info">
+                            <h3>Utsav Tripathi</h3>
+                            <p class="position">Full-Stack Developer & UI/UX Designer</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">Frontend Development</span>
+                                <span class="skill-tag">UI/UX Design</span>
+                                <span class="skill-tag">Responsive Design</span>
+                                <span class="skill-tag">Content Strategy</span>
+                            </div>
+                            <p class="team-quote">“For me, development starts with understanding users. Clean UI, smooth experience, and thoughtful design are as important as solid code. I aim to build websites that look great, feel intuitive, and solve real business problems.”</p>
+                            <a href="#contact" class="btn-team">Contact Me</a>
+                        </div>
                     </div>
                 </div>
 
                 <!-- Team Member 3 -->
-                <div class="team-member">
-                    <div class="member-image">
-                        <img src="images/Animesh.jpeg" alt="Animesh Pandey">
+                <div class="team-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="team-card-inner">
+                        <div class="team-img">
+                            <img src="images/Animesh.jpeg" alt="Animesh Pandey">
+                            <div class="team-social">
+                                <a href="#" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                                <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-info">
+                            <h3>Animesh Pandey</h3>
+                            <p class="position">Backend Developer & Deployment Engineer</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">Backend Development</span>
+                                <span class="skill-tag">DevOps</span>
+                                <span class="skill-tag">Cloud Services</span>
+                                <span class="skill-tag">External APIs</span>
+                                <span class="skill-tag">Deployment</span>
+                            </div>
+                            <p class="team-quote">"I enjoy working behind the scenes — optimizing systems, integrating APIs, and making sure everything runs efficiently. My goal is to keep applications lightweight, fast, and dependable under real usage."</p>
+                            <a href="#contact" class="btn-team">Contact Me</a>
+                        </div>
                     </div>
-                    <h3>Animesh Pandey</h3>
-                    <p class="role">Backend Developer & Deployment Engineer</p>
-                    <div class="skills">
-                        <span>Backend Development</span>
-                        <span>External APIs</span>
-                        <span> Deployment</span>
-                        <span>Space Optimization</span>
-                        
-                    </div>
-                    <p class="experience">1+ year experience</p>
-                    <p class="description"></p>
-                    <div class="social-links">
-                        <a href="https://www.instagram.com/_animeshpandey18/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
                 </div>
             </div>
         </div>
@@ -487,6 +710,59 @@
         <i class="fas fa-arrow-up"></i>
     </a>
 
+    <!-- Slick Carousel JS -->
+    <script type="text/javascript" src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            disable: 'mobile'
+        });
+    </script>
+    <script>
+        $(document).ready(function(){
+            $('.hero-carousel').slick({
+                dots: true,
+                infinite: true,
+                speed: 800,
+                fade: false,
+                cssEase: 'ease-in-out',
+                autoplay: true,
+                autoplaySpeed: 3000,
+                arrows: true,
+                prevArrow: '<button type="button" class="slick-prev"><i class="fas fa-chevron-left"></i></button>',
+                nextArrow: '<button type="button" class="slick-next"><i class="fas fa-chevron-right"></i></button>',
+                slidesToShow: 1,
+                slidesToScroll: 1,
+                centerMode: true,
+                centerPadding: '0',
+                responsive: [
+                    {
+                        breakpoint: 768,
+                        settings: {
+                            arrows: true,
+                            centerMode: true,
+                            centerPadding: '40px',
+                            slidesToShow: 1
+                        }
+                    },
+                    {
+                        breakpoint: 480,
+                        settings: {
+                            arrows: true,
+                            centerMode: true,
+                            centerPadding: '20px',
+                            slidesToShow: 1
+                        }
+                    }
+                ]
+            });
+        });
+    </script>
     <script src="js/script.js"></script>
     <script src="js/animations.js"></script>
     <script>
